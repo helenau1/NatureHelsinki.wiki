@@ -1,0 +1,1 @@
+This project was made with Node.js, Express.js, Bootstrap and Mongo database.
