@@ -1,1 +1,1 @@
-Nature Helsinki is a web page created for the Web App Development with MEAN course offered by Laurea University of Applied Sciences. The page includes information about the nature trails in Helsinki and allows the user to add their own nature sightings data to the database. 
+Nature Helsinki is a web page created for the Web App Development with MEAN course offered by Laurea University of Applied Sciences. The page includes information about the nature trails and species found in Helsinki and allows the user to add their own nature sightings data to the database. 
